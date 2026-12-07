@@ -67,7 +67,7 @@ public class FormDragHelper
     }
 
     /// <summary>关闭窗口</summary>
-    public void Close()
+    public void WinClose()
     {
         _form.Close();
     }

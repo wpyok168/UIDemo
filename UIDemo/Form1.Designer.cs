@@ -33,6 +33,11 @@
             this.uiColorPicker1 = new Sunny.UI.UIColorPicker();
             this.uiTextBox1 = new Sunny.UI.UITextBox();
             this.uiRichTextBox1 = new Sunny.UI.UIRichTextBox();
+            this.uiSymbolButton1 = new Sunny.UI.UISymbolButton();
+            this.uiSymbolButton2 = new Sunny.UI.UISymbolButton();
+            this.uiSymbolButton3 = new Sunny.UI.UISymbolButton();
+            this.panel1 = new System.Windows.Forms.Panel();
+            this.panel1.SuspendLayout();
             this.SuspendLayout();
             // 
             // uiButton1
@@ -106,10 +111,76 @@
             this.uiRichTextBox1.Text = "uiRichTextBox1";
             this.uiRichTextBox1.TextAlignment = System.Drawing.ContentAlignment.MiddleCenter;
             // 
+            // uiSymbolButton1
+            // 
+            this.uiSymbolButton1.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.uiSymbolButton1.FillColor = System.Drawing.Color.Black;
+            this.uiSymbolButton1.FillColor2 = System.Drawing.Color.Empty;
+            this.uiSymbolButton1.FillPressColor = System.Drawing.Color.Cyan;
+            this.uiSymbolButton1.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.uiSymbolButton1.ForePressColor = System.Drawing.Color.Transparent;
+            this.uiSymbolButton1.Location = new System.Drawing.Point(586, 5);
+            this.uiSymbolButton1.MinimumSize = new System.Drawing.Size(1, 1);
+            this.uiSymbolButton1.Name = "uiSymbolButton1";
+            this.uiSymbolButton1.RectColor = System.Drawing.Color.Black;
+            this.uiSymbolButton1.Size = new System.Drawing.Size(60, 35);
+            this.uiSymbolButton1.Style = Sunny.UI.UIStyle.Custom;
+            this.uiSymbolButton1.Symbol = 62161;
+            this.uiSymbolButton1.TabIndex = 3;
+            this.uiSymbolButton1.TipsFont = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.uiSymbolButton1.Click += new System.EventHandler(this.uiSymbolButton1_Click);
+            // 
+            // uiSymbolButton2
+            // 
+            this.uiSymbolButton2.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.uiSymbolButton2.FillColor = System.Drawing.Color.Black;
+            this.uiSymbolButton2.FillColor2 = System.Drawing.Color.Empty;
+            this.uiSymbolButton2.FillPressColor = System.Drawing.Color.Cyan;
+            this.uiSymbolButton2.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.uiSymbolButton2.ForePressColor = System.Drawing.Color.Transparent;
+            this.uiSymbolButton2.Location = new System.Drawing.Point(652, 5);
+            this.uiSymbolButton2.MinimumSize = new System.Drawing.Size(1, 1);
+            this.uiSymbolButton2.Name = "uiSymbolButton2";
+            this.uiSymbolButton2.RectColor = System.Drawing.Color.Black;
+            this.uiSymbolButton2.Size = new System.Drawing.Size(60, 35);
+            this.uiSymbolButton2.Symbol = 62162;
+            this.uiSymbolButton2.TabIndex = 4;
+            this.uiSymbolButton2.TipsFont = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.uiSymbolButton2.Click += new System.EventHandler(this.uiSymbolButton2_Click);
+            // 
+            // uiSymbolButton3
+            // 
+            this.uiSymbolButton3.Cursor = System.Windows.Forms.Cursors.Hand;
+            this.uiSymbolButton3.FillColor = System.Drawing.Color.Black;
+            this.uiSymbolButton3.FillColor2 = System.Drawing.Color.Empty;
+            this.uiSymbolButton3.FillPressColor = System.Drawing.Color.Cyan;
+            this.uiSymbolButton3.Font = new System.Drawing.Font("宋体", 12F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.uiSymbolButton3.ForePressColor = System.Drawing.Color.Transparent;
+            this.uiSymbolButton3.Location = new System.Drawing.Point(718, 5);
+            this.uiSymbolButton3.MinimumSize = new System.Drawing.Size(1, 1);
+            this.uiSymbolButton3.Name = "uiSymbolButton3";
+            this.uiSymbolButton3.RectColor = System.Drawing.Color.Black;
+            this.uiSymbolButton3.Size = new System.Drawing.Size(60, 35);
+            this.uiSymbolButton3.Symbol = 62163;
+            this.uiSymbolButton3.TabIndex = 5;
+            this.uiSymbolButton3.TipsFont = new System.Drawing.Font("宋体", 9F, System.Drawing.FontStyle.Regular, System.Drawing.GraphicsUnit.Point, ((byte)(134)));
+            this.uiSymbolButton3.Click += new System.EventHandler(this.uiSymbolButton3_Click);
+            // 
+            // panel1
+            // 
+            this.panel1.Controls.Add(this.uiSymbolButton1);
+            this.panel1.Controls.Add(this.uiSymbolButton3);
+            this.panel1.Controls.Add(this.uiSymbolButton2);
+            this.panel1.Location = new System.Drawing.Point(0, 0);
+            this.panel1.Name = "panel1";
+            this.panel1.Size = new System.Drawing.Size(797, 45);
+            this.panel1.TabIndex = 6;
+            // 
             // Form1
             // 
             this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.None;
             this.ClientSize = new System.Drawing.Size(800, 450);
+            this.Controls.Add(this.panel1);
             this.Controls.Add(this.uiRichTextBox1);
             this.Controls.Add(this.uiTextBox1);
             this.Controls.Add(this.uiColorPicker1);
@@ -120,6 +191,7 @@
             this.ZoomScaleRect = new System.Drawing.Rectangle(15, 15, 800, 450);
             this.FormClosing += new System.Windows.Forms.FormClosingEventHandler(this.Form1_FormClosing);
             this.Load += new System.EventHandler(this.Form1_Load);
+            this.panel1.ResumeLayout(false);
             this.ResumeLayout(false);
 
         }
@@ -131,6 +203,10 @@
         private Sunny.UI.UIColorPicker uiColorPicker1;
         private Sunny.UI.UITextBox uiTextBox1;
         private Sunny.UI.UIRichTextBox uiRichTextBox1;
+        private Sunny.UI.UISymbolButton uiSymbolButton1;
+        private Sunny.UI.UISymbolButton uiSymbolButton2;
+        private Sunny.UI.UISymbolButton uiSymbolButton3;
+        private System.Windows.Forms.Panel panel1;
     }
 }
 
